@@ -8,7 +8,7 @@ import { FaGithub } from "react-icons/fa";
 /* ============================================================
    Types
    ============================================================ */
-type Category = "All" | "Full Stack" | "Frontend" | "AI" | "Backend" | "Games";
+type Category = "All" | "Full Stack" | "Frontend" | "AI" | "Backend" | "Games" | "Mobile";
 
 interface Project {
   title: string;
@@ -139,6 +139,17 @@ const projectsData: Project[] = [
     year: "2025",
     category: "Frontend",
   },
+    {
+    title: "Campus Life & Service App",
+    description:
+      "Cross-platform mobile app for campus life and student services, built with React Native.",
+    image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1200&auto=format&fit=crop",
+    tags: ["React Native", "Mobile App", "JavaScript"],
+    githubLink: "https://github.com/dawit708/Mobile-app-project.git",
+    demoLink: "#",
+    year: "2026",
+    category: "Mobile",
+  },
   {
     title: "Apple Website Replica",
     description:
@@ -174,7 +185,7 @@ const projectsData: Project[] = [
   },
 ];
 
-const CATEGORIES: Category[] = ["All", "Full Stack", "Frontend", "AI", "Backend", "Games"];
+const CATEGORIES: Category[] = ["All", "Full Stack", "Frontend", "AI", "Backend", "Games", "Mobile"];
 
 /* ============================================================
    Motion
